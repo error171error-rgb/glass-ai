@@ -53,6 +53,9 @@ jobs:
             # Удаляем сгенерированный MainActivity.kt, чтобы работал наш Java MainActivity.java
             rm -rf ./android/app/src/main/kotlin
 
+            # Удаляем сгенерированный тест: он ссылается на несуществующий MyApp и новый material_ui
+            rm -rf ./test
+
             # Гарантируем правильный applicationId, namespace и minSdk >= 23
             if [ -f "android/app/build.gradle.kts" ]; then
               sed -i 's/namespace = ".*"/namespace = "com.ios27.ai"/' android/app/build.gradle.kts
