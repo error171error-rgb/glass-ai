@@ -1,0 +1,14 @@
+{
+  "version": "latest",
+  "notes": "Обновление сборки: stillA-0.9.0-arm64-v8a-release.apk",
+  "platforms": {
+    "android": {
+      "label": "Android (.apk)",
+      "filename": "stillA-0.9.0-arm64-v8a-release.apk",
+      "size": "63.1 МБ",
+      "url": "https://github.com/error171error-rgb/stillA-project/releases/download/latest/stillA-0.9.0-arm64-v8a-release.apk",
+      "version": "latest"
+    }
+  },
+  "updated_at": 1798515064
+}
