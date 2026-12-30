@@ -1,4 +1,4 @@
-# Glass AI — Flutter (Dart) + Android Java в стиле iOS 27 Liquid Glass
+# stillA proj — Flutter (Dart) + Android Java в стиле iOS 27 Liquid Glass
 
 Приложение для Android с вводом своего API-ключа и тремя режимами:
 1. **Обычный чат** — OpenAI-совместимые API (OpenAI, OpenRouter, DeepSeek, Groq, локальный Ollama) и нативный Gemini API.

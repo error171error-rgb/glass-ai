@@ -148,7 +148,7 @@ class DeviceBridge {
           final res = await _channel.invokeMethod<String>('setAlarm', {
             'hour': (args['hour'] as num?)?.toInt() ?? 8,
             'minute': (args['minute'] as num?)?.toInt() ?? 0,
-            'label': args['label']?.toString() ?? 'Glass AI',
+            'label': args['label']?.toString() ?? 'stillA proj',
           });
           return res ?? 'Будильник установлен';
 
@@ -722,7 +722,7 @@ class GlassAiApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Glass AI',
+      title: 'stillA proj',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,
@@ -1183,7 +1183,7 @@ class _TopGlassBar extends StatelessWidget {
                     mainAxisSize: MainAxisSize.min,
                     children: [
                       Text(
-                        'Glass AI',
+                        'stillA proj',
                         style: TextStyle(color: textColor, fontSize: 16, fontWeight: FontWeight.w700),
                       ),
                       Text(
